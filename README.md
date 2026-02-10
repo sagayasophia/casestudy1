@@ -1,2 +1,2 @@
 # casestudy1
-FSE Training Case study Part1
+FSE Training Case study Day1
